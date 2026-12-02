@@ -1,14 +1,11 @@
-// Conteúdo institucional e canais da VIVUS BUSINESS.
 export const site = {
-  name: "VIVUS BUSINESS",
-  headline: "Sua empresa merece uma presença digital à altura do seu potencial.",
+  name: "SantiagoTech",
+  headline: "Transformamos ideias em soluções digitais.",
   intro:
-    "Desenvolvemos sites e sistemas personalizados que fortalecem sua marca, atraem clientes, ampliam oportunidades e tornam sua operação mais eficiente.",
+    "Criamos sites profissionais e sistemas personalizados para empresas que desejam crescer, vender mais e trabalhar com eficiência.",
   description:
-    "A VIVUS BUSINESS desenvolve sites profissionais, landing pages, sistemas personalizados e automações para empresas que querem crescer com tecnologia.",
-  contacts: {
-    whatsapp: "5575987022496", // Número comercial existente, só dígitos com DDI e DDD.
-  },
+    "A SantiagoTech cria sites profissionais e sistemas personalizados para empresas que querem crescer com tecnologia.",
+  contacts: { whatsapp: "5575987022496" },
   whatsappMessage: "Olá! Gostaria de solicitar um orçamento para uma solução digital.",
   benefits: [
     { title: "Mais oportunidades", text: "Apresente seus produtos e serviços a novos clientes que procuram soluções como a sua." },
@@ -20,7 +17,7 @@ export const site = {
   ],
   services: [
     { icon: "globe", title: "Sites profissionais", text: "Sites modernos e responsivos para apresentar empresas, serviços e produtos com clareza." },
-    { icon: "megaphone", title: "Landing pages", text: "Páginas estratégicas que conduzem visitantes a entrar em contato e conhecer sua oferta." },
+    { icon: "megaphone", title: "Páginas comerciais", text: "Páginas estratégicas que conduzem visitantes a entrar em contato e conhecer sua oferta." },
     { icon: "app", title: "Sistemas personalizados", text: "Soluções digitais desenhadas para as necessidades e a rotina da sua empresa." },
     { icon: "layers", title: "Plataformas web", text: "Aplicações completas para digitalizar operações e organizar informações em um só lugar." },
     { icon: "refresh", title: "Automação de processos", text: "Tecnologia para simplificar atividades repetitivas e dar mais fluidez ao trabalho." },
@@ -34,6 +31,4 @@ export const site = {
   about: "Transformamos necessidades empresariais em soluções digitais inteligentes. Combinamos tecnologia, design e estratégia para ajudar empresas a conquistar oportunidades, fortalecer sua presença no mercado e trabalhar melhor.",
 };
 
-export const whatsappUrl = site.contacts.whatsapp
-  ? `https://wa.me/${site.contacts.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`
-  : "";
+export const whatsappUrl = `https://wa.me/${site.contacts.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`;
