@@ -13,7 +13,7 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", fontSize: 64, fontWeight: 600, lineHeight: 1.05, fontFamily: "sans-serif" }}>{site.headline}</div>
         <div style={{ display: "flex", fontSize: 23, color: "#9299a5", marginTop: 28 }}>Sites profissionais e sistemas personalizados</div>
       </div>
-      <div style={{ display: "flex", width: 12, height: 360, borderRadius: 12, background: "linear-gradient(#00a6ff,#075bff)" }} />
+      <div style={{ display: "flex", width: 12, height: 360, borderRadius: 12, background: "linear-gradient(90deg, #00a6ff 0%, #075bff 100%)" }} />
     </div>,
     size,
   );
